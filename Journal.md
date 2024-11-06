@@ -8,3 +8,11 @@ Ich startete den Tag mit dem generieren einer React App. Gleich machte ich mich 
 
 # 06.09.24
 
+# 13.09.24
+
+# 27.09.24
+
+# 25.10.24
+
+# 01.11.24
+
