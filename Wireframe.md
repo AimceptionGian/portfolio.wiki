@@ -12,5 +12,5 @@ Hier finden Sie das Wireframe, welches ich als Vorlage für meine Webseite entwo
 # Interessen
 ![image](https://github.com/user-attachments/assets/223c705a-3cb2-4d3f-b2aa-dbcd42292535)
 
-## PDF
+## Link zum PDF
 [Hier](https://github.com/user-attachments/files/17653920/wireframe.pdf) können Sie das Wireframe als PDF herunterladen.
