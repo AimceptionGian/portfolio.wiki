@@ -1,1 +1,1 @@
-Welcome to the portfolio wiki!
+Hier finden Sie allerlei Hintergrundinformationen zum Projekt.
