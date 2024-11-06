@@ -1,4 +1,4 @@
-# Hier finden Sie das Wireframe, welches ich als Vorlage für meine Webseite entworfen habe.
+Hier finden Sie das Wireframe, welches ich als Vorlage für meine Webseite entworfen habe.
 
 ## Startseite
 ![image](https://github.com/user-attachments/assets/5f45ee93-2e2b-4b60-a367-ccd880baa3d7)
