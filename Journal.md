@@ -7,8 +7,10 @@ Dieser Tag war für mich der Startschuss für das Projekt. Ich habe direkt mit d
 Ich startete den Tag mit dem generieren einer React App. Gleich machte ich mich dann an die Arbeit das zuvor erstellte Wireframe umzusetzen. Dabei begann ich mit der Startseite. Ich verwendete Filler Images, da ich noch keine Fotos geschossen hatte. Der grösste Zeitaufwand dabei war das Unterteilen des Titels in zwei Farben.
 
 # 06.09.24
+An diesem Tag habe ich mich um die Navigation der Seite gekümmert. Ich musste dafür noch die anderen Pages erstellen und habe diese bereits grob designet.
 
 # 13.09.24
+An diesem Tag habe ich die Navigation vervollständigt, indem ich die Buttons designet und auf der Seite angeordnet habe.
 
 # 27.09.24
 
