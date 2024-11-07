@@ -1,20 +1,23 @@
 Hier finden Sie eine nach Datum geordnete Auflistung von Erledigtem.
 
 # 23.08.24
-Dieser Tag war für mich der Startschuss für das Projekt. Ich habe direkt mit der Themenwahl begonnen. Da ich wusste, dass wir uns eine längere Zeit mit diesem Projekt beschäftigen werden, habe ich mir gut überlegt, was ich umsetzen möchte. Ich habe mich dann für eine Portfolio-Webseite entschieden, da ich darin einen Nutzen sehe und die Motivation dementsprechend hoch ist. Gleich als mir die Idee klar wurde, befasste ich mich zuerst einmal damit nach Referenzmaterial zu suchen, also andere Webseiten, welche mir Inspiration für mein Wireframe boten. Das entwerfen des Wireframes war ein laufender Prozess von Designen, nach weiterer Inspiration suchen, abwechslungsweise, bis das Wireframe feststand.
+Da ich an diesem Tag krank war, fing ich erst eine Woche später mit dem Projekt an. Ich habe mir dennoch einige Gedanken dazu gemacht, was für ein Projekt ich umsetzen könnte, sobald ich die Rahmenbedingungen des Projekts nachgelesen hatte.
 
 # 30.08.24
-Ich startete den Tag mit dem generieren einer React App. Gleich machte ich mich dann an die Arbeit das zuvor erstellte Wireframe umzusetzen. Dabei begann ich mit der Startseite. Ich verwendete Filler Images, da ich noch keine Fotos geschossen hatte. Der grösste Zeitaufwand dabei war das Unterteilen des Titels in zwei Farben.
+Dieser Tag war für mich der Startschuss für das Projekt. Ich habe direkt mit der Themenwahl begonnen, was mir durch meine kleine Vorarbeit in der letzten Woche ziemlich leicht fiel. Da ich wusste, dass wir uns eine längere Zeit mit diesem Projekt beschäftigen werden, habe ich mir aber dennoch gut überlegt, was ich umsetzen möchte. Ich habe mich dann für eine Portfolio-Webseite entschieden, da ich darin einen Nutzen sehe und die Motivation dementsprechend hoch ist. Gleich als mir die Idee klar wurde, befasste ich mich zuerst einmal damit nach Referenzmaterial zu suchen, also andere Webseiten, welche mir Inspiration für mein Wireframe boten. Das entwerfen des Wireframes war ein laufender Prozess von Designen, nach weiterer Inspiration suchen, abwechslungsweise, bis das Wireframe feststand.
 
 # 06.09.24
-An diesem Tag habe ich mich um die Navigation der Seite gekümmert. Ich musste dafür noch die anderen Pages erstellen und habe diese bereits grob designet.
+Ich startete den Tag mit dem generieren einer React App. Gleich machte ich mich dann an die Arbeit das zuvor erstellte Wireframe umzusetzen. Dabei begann ich mit der Startseite. Ich verwendete Filler Images, da ich noch keine Fotos geschossen hatte. Der grösste Zeitaufwand dabei war das Unterteilen des Titels in zwei Farben.
 
 # 13.09.24
-An diesem Tag habe ich die Navigation vervollständigt, indem ich die Buttons designet und auf der Seite angeordnet habe.
+An diesem Tag habe ich mich um die Navigation der Seite gekümmert. Ich musste dafür noch die weiteren Seiten erstellen und habe diese bereits grob designet. Parallel habe ich mich mit der Planung der Bilder beschäftigt, das heisst ich habe mir während der Umsetzung des Wireframes überlegt, was für Bilder ich für die jeweiligen Seite genau brauche, um meine Vision genau umzusetzen.
 
 # 27.09.24
+An diesem Tag habe ich die Navigation vervollständigt, indem ich die Buttons designet und auf der Seite angeordnet habe. Dazu musste ich auch beachten, dass das Layout und die Farbe der Buttons von Seite zu Seite variieren.
 
 # 25.10.24
+Wie angetönt haben die verschiedenen Seiten ein anderes Layout. An diesem Tag habe ich also begonnen die weiteren Seiten zu gestalten. Dazu habe ich auch wieder Filler-Images verwendet.
 
 # 01.11.24
-
+An diesem Tag habe ich den Text für die Startseite geschrieben und anschliessend geschaut, dass der Text schön formatiert ist. Danach habe ich mit der Umsetzung von der Referenzen Seite begonnen. Dafür habe ich zuerst ein paar Stock Images als Platzhalter herausgesucht, um diese anschliessend in die Seite zu implementieren. Es gab einige Schwierigkeiten mit der Anordnung der Bilder, da ich eine freie Anordnung dieser Art noch nie vorher umgesetzt hatte und auch erst rausfinden musste wie ich sie genau platzieren kann. Ich bin damit noch nicht ganz fertig geworden, beziehungsweise noch nicht zufrieden, jedoch stört mich aktuell nur, dass man auf der Seite jetzt runterscrollen kann, was man nicht können sollte. Weitere Unzufriedenheiten werde
+ich dann später mit den richtigen Bildern ausmerzen.
