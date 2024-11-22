@@ -29,3 +29,4 @@ Innerhalb dieser Lektionen habe ich an der Designumsetzung der Referenzen-Seite 
 An diesem Tag habe ich weiter an der Umsetzung/Design von der Referenzen-Seite gearbeitet. Zuerst habe ich die Umstrukturierung, welche ich das letzte Mal begonnen habe, fertiggestellt und somit dafür gesorgt, dass der Code nachhaltiger ist. Anschliessend habe ich zwei Texte eingefügt, welche durch ihre Anordnung einige neue Komplikationen mit sich brachten. Als ich das in den Griff bekommen hatte, habe ich damit begonnen eine Auflistung von Bild- und Text-Paaren, welche später mit Referenzprojekten gefüllt werden, auszuarbeiten.
 
 # 22.11.24
+An diesem Tag habe ich mich darum gekümmert die Referenzen-Auflistung von Bild- und Text-Paaren nachhaltig zu gestalten. Ich habe also mithilfe von JavaScript die Referenzen aus einer Liste abgerufen, sodass man die Bilder und Texte lediglich in der Liste anpassen muss und somit auch beliebig viele neue Referenzen zur Liste hinzufügen kann.
