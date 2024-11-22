@@ -24,3 +24,8 @@ ich dann später mit den richtigen Bildern ausmerzen.
 
 # 08.11.24
 Innerhalb dieser Lektionen habe ich an der Designumsetzung der Referenzen-Seite gearbeitet. Ich habe bemerkt, dass ich die Grundlegende Struktur der Seite nicht gut umgesetzt hatte. Ich habe viel mit absoluten Positionen gearbeitet. Mir wurde dies erst bewusst, als ich noch weitere Elemente zur Seite hinzufügen wollte. Diesen Tag habe ich also damit verbracht, die Seite nochmals ganz neu zu erarbeiten. Diesmal mit einer guten Struktur. Es gab einige Komplikationen mit der Darstellung und ich habe einmal mehr gemerkt, warum man ein CSS-Framework benutzen sollte. Für das Projekt wollte ich aber, dass möglichst alles von der Seite von mir kommt, da es schliesslich eine Portfolio-Webseite wird.
+
+# 15.11.24
+An diesem Tag habe ich weiter an der Umsetzung/Design von der Referenzen-Seite gearbeitet. Zuerst habe ich die Umstrukturierung, welche ich das letzte Mal begonnen habe, fertiggestellt und somit dafür gesorgt, dass der Code nachhaltiger ist. Anschliessend habe ich zwei Texte eingefügt, welche durch ihre Anordnung einige neue Komplikationen mit sich brachten. Als ich das in den Griff bekommen hatte, habe ich damit begonnen eine Auflistung von Bild- und Text-Paaren, welche später mit Referenzprojekten gefüllt werden, auszuarbeiten.
+
+# 22.11.24
