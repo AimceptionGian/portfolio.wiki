@@ -30,3 +30,5 @@ An diesem Tag habe ich weiter an der Umsetzung/Design von der Referenzen-Seite g
 
 # 22.11.24
 An diesem Tag habe ich mich darum gekümmert die Referenzen-Auflistung von Bild- und Text-Paaren nachhaltig zu gestalten. Ich habe also mithilfe von JavaScript die Referenzen aus einer Liste abgerufen, sodass man die Bilder und Texte lediglich in der Liste anpassen muss und somit auch beliebig viele neue Referenzen zur Liste hinzufügen kann. Ich musste mir überlegen, wie ich jedes zweite Bild versetzt darstellen kann und wie ich das Bild mithilfe des Indexes des Textes auswählen kann. Eine weitere Schwierigkeit zeigte sich wieder aufgrund der zuvor benutzten absoluten Darstellung. Dadurch gab es keinen Abstand zwischen den zentrierten Elementen (Titel + Bilder). Um dieses Problem zu lösen fügte ich ein div ein, welches die grösse des Bildschirms hat, sodass die Auflistung der Referenzen darunter angezeigt werden.
+
+# 29.11.24
