@@ -1,3 +1,3 @@
-Hier finden Sie die Daily-Scrums, welche ich jeweils mit Herrn Cavuoti gehalten habe
+Hier finden Sie die Daily-Scrums, welche ich jeweils mit Herrn Cavuoti gehalten habe.
 ## 29.11.24
 Ich habe Herr Cavuoti meinen bisherigen Fortschritt gezeigt. Genauer habe ich ihm die Auflistung von den Referenzen gezeigt, welche ich mit JavaScript umgesetzt hatte. Zudem habe ich meine Probleme mit der Performance der Seite geschildert. Herr Cavuoti hat mir dann eine Browser-Extension gezeigt, welche die Webseite analysiert und Verbesserungspotential aufzeigt. Herr Cavuoti hat mich dann auch noch darauf hingewiesen, dass die Bilder, die ich auf der Webseite verwende, viel zu gross sind und dies auch stark zu der schlechten Performance beiträgt.
