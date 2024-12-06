@@ -36,3 +36,4 @@ Ich habe viel Zeit mit dem [Daily-Scrum](https://github.com/AimceptionGian/portf
 
 # 06.12.24
 Zuerst habe ich mit einem Abstand zwischen den Bildern rumprobiert, habe mich schlussendlich aber dagegen entschieden, da es mit dem darüberliegenden Titel komisch aussehen würde. Danach habe ich mich daran gemacht einen Text einzublenden und das Bild abzudunkeln, wenn man mit der Maus darüberfährt. Anfangs gab es viele Probleme, welche ich aber sehr schnell lösen konnte. Zum Beispiel war der Text falsch angeordnet, wodurch direkt zwei Probleme entstanden. Der Texthintergrund hat auf der ganzen Webseite gewütet und es war zu jeder Zeit ein kleiner Rand unterhalb der Bilder zu sehen.
+Bevor ich noch weitere Kleinigkeiten auf der Interessen und Referenzen Seite implementiert habe, habe ich mit dem Styling der Kontak Seite begonnen.
